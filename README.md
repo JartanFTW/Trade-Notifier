@@ -1,6 +1,6 @@
 # Trade-Notifier
 Horizon is a Python trade notifier for Roblox, compiled to an executable using pyinstaller.  
-Horizon is being actively maintained by Jartan, and features are being implemented on request.  
+This version of Horizon is maintained and considered stable. More features may be implemented eventually.  
   
 Horizon boasts an impressive range of features, including custom-built images at runtime adapting to detected trade data and predefined image configuration.  
 Themes are Horizon's most impressive feature, making it easy for anyone to make a beautiful theme suited to what they need.  
@@ -9,8 +9,8 @@ Ontop of this, Horizon also has maintained documentation available on the Wiki t
 Contact:  
 Email: jgogox@gmail.com  
 Discord Server: https://discord.gg/BkvDsaynvU  
-Discord User/Tag: Jartan#7450  
-Discord ID: 121343381069627392  
+Discord User/Tag: jartan  
+Discord ID: 511608939477991425  
 
 Donations:  
 PayPal: paypal.me/Jartans  
