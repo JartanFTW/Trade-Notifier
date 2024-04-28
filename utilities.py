@@ -166,7 +166,7 @@ async def get_roli_data():
 
         logger.info("Getting rolimon's data")
 
-        request = await client.get("https://www.rolimons.com/itemapi/itemdetails")
+        request = await client.get("https://api.rolimons.com/items/v1/itemdetails")
 
     if request.status_code == 200:
 
